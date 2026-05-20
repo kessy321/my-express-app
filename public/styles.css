@@ -1,0 +1,16 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background-color: pink;
+}
+
+nav {
+  background: black;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
